@@ -17,9 +17,9 @@ I'm a graduate student in the **PGDBA program** — a joint initiative of IIM Ca
 
 My work focuses on building rigorous, reproducible data science pipelines: from exploratory analysis to production-ready scripts. I care deeply about the *why* behind a model, not just the metric.
 
-- 🔭 Currently working on: **[Your active project — e.g., quant signal research / NLP pipeline]**
-- 🌱 Learning: **[e.g., MLOps · Transformer fine-tuning · Causal Inference]**
-- 💬 Ask me about: **[Your strongest area — e.g., time series / bioinformatics / sports analytics]**
+- 🔭 Currently working on: **[quant signal research / NLP pipeline]**
+- 🌱 Learning: **[MLOps · Transformer fine-tuning · Causal Inference]**
+- 💬 Ask me about: **[time series / bioinformatics / sports analytics]**
 
 ---
 ## 📌 Featured Projects
